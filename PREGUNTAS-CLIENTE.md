@@ -30,6 +30,23 @@ nuestras: están publicadas ahí hoy. Solo hace falta saber si siguen vigentes.
 
 ---
 
+0.3 **Necesitamos una foto de acción para la portada.**
+    La que estaba se retiró el 2026-12-01 y en las 131 fotos que tenemos no
+    hay otra igual: todas son de grupo posando o entregas de premios. Ahora
+    mismo la portada es una foto de grupo, que funciona pero no transmite que
+    aquí se juega al tenis. Lo que hace falta, y se saca en cinco minutos un
+    sábado cualquiera:
+
+    - **horizontal**, el teléfono girado;
+    - alguien **golpeando, sacando o voleando**, no posando;
+    - el jugador **a un lado**, dejando el otro tercio despejado para el texto;
+    - **fondo limpio**: la malla verde va perfecta; evitar edificios, árboles
+      y cielo detrás del jugador, que es lo que arruina la legibilidad;
+    - **adultos**, o menores solo con permiso escrito de los padres;
+    - mínimo 3000 px de ancho y sin recortar antes de mandarla.
+
+---
+
 ## 1. Bloquean el lanzamiento
 
 Estas cinco afirmaciones **ya están en la web** y no salen de ningún documento

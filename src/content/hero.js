@@ -33,31 +33,49 @@ export const hero = {
   ctaLabel: 'Agenda tu clase de prueba',
   ctaNote: 'Te respondemos por WhatsApp.',
   image: {
-    src: '/images/hero-forehand.webp',
+    src: '/images/hero-grupo.webp',
     width: 1800,
     height: 1012,
-    alt: 'Jugador de tenis a punto de golpear de derecha en una cancha de arcilla, con la pelota en el aire.',
+    alt: 'Ocho jugadores adultos de Alfa Tenis posan juntos en la cancha de arcilla al atardecer.',
     /**
-     * Below `sm` the 16:9 photo is cropped so hard by object-cover that a
-     * phone sees only 26% of it — 467 of 1800 columns — while downloading all
-     * 229 KB. This is the same frame pre-cropped to what a phone already
-     * shows, 560 columns centred on the player, so nothing about the picture
-     * changes and 136 KB stop being sent.
+     * ── Why this photo ─────────────────────────────────────────────────────
+     * The previous hero, a player mid-forehand, was WITHDRAWN BY THE CLIENT on
+     * 2026-12-01 and must not come back. Its files are deleted from
+     * `public/images/`; `public/` is published verbatim, so leaving them would
+     * have kept it reachable by URL.
      *
-     * It does NOT make the hero sharper: the source has 1012 rows for 812 CSS
-     * pixels either way, so both land at 1.25 device pixels per CSS pixel on
-     * a DPR 2 phone. A genuinely sharper phone hero would have to be re-cut
-     * from the 4032x3024 originals in ~/alfa-tenis-fotos, which is a framing
-     * decision and not this.
+     * All 131 photos in ~/alfa-tenis-fotos were reviewed for a replacement.
+     * The 26 landscape frames are every one of them posed group lines, prize
+     * hand-overs or shots of trophies; of the 95 portraits only three looked
+     * like action and all three are distant with a cluttered background. The
+     * batch contains no second close action photo. Marco chose this group
+     * frame as the interim.
+     *
+     * Be honest about what it is: eight adults standing still. It does not
+     * say "tennis" the way the withdrawn one did, and both crops are built to
+     * limit that rather than fix it. **Ask the client for a proper action
+     * photo** — landscape, subject to one side, clean backdrop (the green
+     * windscreen works), nothing shot against the sky.
+     *
+     * ── The crops ──────────────────────────────────────────────────────────
+     * Desktop takes a 3400x1912 window from y=1000 of the 4032x3024 original,
+     * which drops the apartment block out of frame and makes the group big
+     * enough to read. The right-to-left gradient then covers the last five
+     * players, so a desktop visitor sees two or three of the eight.
+     *
+     * The phone file solves a harder problem: in the original the group spans
+     * 36%-85% of the height, which is exactly where the copy sits. The window
+     * starts at y=950 so the heads land at 7% and the faces clear the
+     * headline; everything below the chest is behind the text on purpose.
      *
      * Art direction, so it needs <picture> + media, not srcset/sizes: the two
      * files have different aspect ratios and srcset is only allowed to choose
      * between renditions of the SAME crop.
      */
     phone: {
-      src: '/images/hero-forehand-phone.webp',
-      width: 560,
-      height: 1012,
+      src: '/images/hero-grupo-phone.webp',
+      width: 620,
+      height: 1120,
       /** Matches Tailwind's `sm` breakpoint: below it, use this file. */
       media: '(max-width: 639px)',
     },
