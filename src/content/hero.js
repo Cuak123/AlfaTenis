@@ -31,7 +31,16 @@ export const hero = {
   subcopy:
     'Formamos jugadores desde los 3 años, de principiantes a competitivos, con entrenadores de circuito nacional.',
   ctaLabel: 'Agenda tu clase de prueba',
-  ctaNote: 'Te respondemos por WhatsApp.',
+  /**
+   * The price goes HERE and not on the button. The button is the moment of the
+   * click; a figure on it adds friction exactly where it costs most. Directly
+   * under it, the same figure is information rather than an obstacle — and it
+   * has to be on the page at all, because a charge first mentioned inside the
+   * WhatsApp chat both defeats the filter it exists for and ambushes the
+   * visitor. The old note here said "Te respondemos por WhatsApp", which the
+   * green button already implies.
+   */
+  ctaNote: 'S/ 20 que se descuentan de tu primer paquete.',
   image: {
     src: '/images/hero-grupo.webp',
     width: 1800,

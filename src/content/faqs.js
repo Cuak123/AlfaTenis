@@ -24,6 +24,13 @@
  */
 export const faqs = [
   {
+    id: 'clase-prueba',
+    sourced: true, // S/ 20 y el descuento: decision del cliente via Marco, 2026-12-22.
+    question: '¿La primera clase tiene costo?',
+    answer:
+      'La clase de prueba cuesta S/ 20, y ese monto se descuenta de tu primer paquete de clases: si te matriculas, no te cuesta nada. Coordinamos el día y la hora por WhatsApp.',
+  },
+  {
     id: 'experiencia-raqueta',
     sourced: false, // Que se preste raqueta y pelotas no aparece en ninguna fuente del cliente.
     question: '¿Necesito tener experiencia previa o raqueta propia?',

@@ -62,6 +62,37 @@ export const reducedRate = {
     'Tarifa exclusiva para socios de la Fuerza Aérea del Perú. Para el resto aplica la tarifa regular.',
 };
 
+/**
+ * The first class is PAID, S/ 20, and it IS credited against the first pack.
+ *
+ * SOURCE: Marco, 2026-12-22. The client's decision, not a figure off a flyer.
+ *
+ * Still called a *clase de prueba*. The name was briefly changed to
+ * *evaluación* while the charge was thought to be non-refundable, because
+ * "prueba" reads as free in Perú and charging under that name would have
+ * opened the first contact with a correction. Crediting it back removes that
+ * problem: the money returns to anyone who enrols, so the familiar word — the
+ * one people search for and the one the client's own channels have used for
+ * years — is honest as long as the price and the credit travel with it.
+ *
+ * Never print the price without the credit beside it. Half this sentence is
+ * a cost and the other half is what cancels it.
+ *
+ * What the class includes is NOT asserted anywhere: nobody has confirmed it.
+ * See PREGUNTAS-CLIENTE.md.
+ */
+export const trialClass = {
+  soles: 20,
+  label: 'Clase de prueba',
+  /**
+   * Self-contained on purpose. On a phone the big "S/ 20" renders BELOW this
+   * line, so "Se descuentan…" had nothing to refer to until you had already
+   * read past it. Repeating the figure costs a few characters and removes the
+   * moment of confusion.
+   */
+  note: 'Los S/ 20 se descuentan de tu primer paquete de clases.',
+};
+
 /** @type {import('./types.js').PricePlan[]} */
 export const plans = [
   {

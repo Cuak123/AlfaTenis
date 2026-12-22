@@ -86,5 +86,5 @@ export const seo = {
   ogImage: '/images/og-image.jpg',
   titleDefault: 'Alfa Tenis | Academia de tenis en Lima · desde los 3 años',
   descriptionDefault:
-    'Clases de tenis en Lima desde los 3 años, de principiantes a competitivos. Tres sedes y entrenadores de circuito nacional. Agenda tu clase de prueba.',
+    'Clases de tenis en Lima desde los 3 años, de principiantes a competitivos. Entrenadores de circuito nacional. Clase de prueba S/ 20, descontables.',
 };

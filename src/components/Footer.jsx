@@ -1,4 +1,5 @@
 import { Clock, Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
+import { hero } from '../content/hero.js';
 import { brand, contact, nav, social, whatsapp } from '../content/site.js';
 import { openingHours, venues } from '../content/venues.js';
 import { waLinkProps } from '../lib/whatsapp.js';
@@ -48,7 +49,7 @@ export default function Footer() {
               {...waLinkProps('trialClass')}
               className="mt-6 inline-flex min-h-[48px] items-center justify-center rounded-full bg-brand-neon px-6 text-sm font-bold text-brand-dark transition-colors hover:bg-brand-neon-hover"
             >
-              Agenda tu clase de prueba
+              {hero.ctaLabel}
             </a>
           </div>
 

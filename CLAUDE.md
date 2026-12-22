@@ -252,6 +252,11 @@ desktop.
   absence proves nothing. `eslint.config.js` ignores `assets-source` and
   `archive` for the same reason — ESLint walks a directory even when its
   `files` glob would skip everything in it.
+  **Third occurrence, 2026-12-22, and the worst:** not just `node_modules` but
+  `src/` and `public/` too — `du` 0.2 MB against 31 MB logical for `src`.
+  `npm run lint` hung past 300 s. `rm -rf node_modules && npm install` fixed
+  the toolchain again (lint 43 s, then 1 s once warm; build 1m34s, then ~1 s),
+  but nothing reinstalls `src/`. Reinstalling is first aid, not the cure.
 - **No parental consent is on file for any photo of a minor** (Ley N.° 29733).
   Every photo must be checked for who is in the frame, including the
   background — several portraits were set aside only because children were
@@ -335,6 +340,40 @@ exactly one close action shot with a clean backdrop and it is the withdrawn
 one. Getting a real action photo is the open task, and
 `PREGUNTAS-CLIENTE.md` carries the brief.
 
+## The first class is paid, and credited back
+
+Since **2026-12-22 the first class costs S/ 20**, and that S/ 20 **is
+discounted off the first pack**. Marco's decision, relayed that day; not a
+figure from any flyer, and `pricing.js` records that.
+
+It is still a **clase de prueba**. The name was briefly changed to *evaluación*
+on the understanding that the charge was not refundable — "prueba" reads as
+free in Perú, so charging under that name would have opened every first
+contact with a correction. Once Marco confirmed it is credited back the
+objection disappeared, and the familiar word is the better one: it is what
+people search for and what the client's own channels have used for years.
+
+Three decisions worth keeping:
+
+- **Never print the price without the credit next to it.** Half the sentence
+  is a cost and the other half is what cancels it. Splitting them, or pushing
+  the credit into a tooltip or a line further down, turns the best thing about
+  the offer into a surprise charge.
+- **The price is never on the button.** It sits in the note directly under it,
+  where the old copy said "Te respondemos por WhatsApp" — a line the green
+  WhatsApp button already implied. A figure on the button is friction at the
+  click; under it, it is information.
+- **The price is on the page, not saved for the chat.** The four prefilled
+  WhatsApp messages carry it too, so no coach has to raise money first.
+
+**What the class includes is not asserted anywhere.** Nobody has confirmed it.
+The site gives the price and stops.
+
+**Known inconsistency, accepted:** Instagram, Facebook and TikTok still say
+"SOLICITA TU CLASE DE PRUEBA GRATIS". Marco chose to publish without waiting
+for the client to update them. With the credit back the gap is small — free if
+you enrol — but it is not nothing. It is in `PREGUNTAS-CLIENTE.md`.
+
 ## Client data: what is confirmed, what is not
 
 Confirmed and live (from the client's spreadsheet and flyers, 2026-11-18):
@@ -381,13 +420,6 @@ what the site currently asserts, and it keeps the already-decided items in a
 closing section so they do not get re-asked. Keep the two in sync: this
 section is the working note, that file is the client-facing version.
 
-- **The free trial class.** alfatenis.com advertises "SOLICITA TU CLASE DE
-  PRUEBA GRATIS". This site's main CTA says only "Agenda tu clase de prueba"
-  and the word *gratis* appears nowhere. That is the same source the social
-  URLs and the JSON-LD `sameAs` were taken from, so the standard applied to it
-  has been inconsistent — but a free-class promise is a commercial commitment,
-  so it stays unpublished until the client confirms. Likely the single largest
-  conversion lever left.
 - **The class timetable.** Same situation: alfatenis.com says "De las 4:00 pm
   a 7:00 pm", which is the timetable this repo removed in November as
   unsourced. It is not invented — it has the client's own live site behind it.

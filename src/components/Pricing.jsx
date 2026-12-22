@@ -4,6 +4,7 @@ import {
   plans,
   pricingSection,
   reducedRate,
+  trialClass,
 } from '../content/pricing.js';
 import { waLinkProps } from '../lib/whatsapp.js';
 
@@ -51,7 +52,26 @@ export default function Pricing() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-5 sm:mt-16 lg:grid-cols-2 lg:gap-6">
+        {/* The trial class is the entry point to every pack, so it goes above
+            them rather than reading as a fourth option beside them. The price
+            and the credit are rendered together on purpose — S/ 20 alone is a
+            cost, and the sentence that cancels it must not be a line further
+            down or in a tooltip. */}
+        <div className="mt-10 flex flex-col gap-3 rounded-2xl border border-brand-neon/30 bg-brand-neon/5 p-5 sm:mt-12 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+          <div>
+            <h3 className="text-base font-bold text-white sm:text-lg">
+              {trialClass.label}
+            </h3>
+            <p className="mt-1 text-sm leading-relaxed text-slate-300">
+              {trialClass.note}
+            </p>
+          </div>
+          <p className="shrink-0 text-2xl font-extrabold text-brand-neon sm:text-3xl">
+            {pricingSection.currency} {trialClass.soles}
+          </p>
+        </div>
+
+        <div className="mt-6 grid gap-5 sm:mt-8 lg:grid-cols-2 lg:gap-6">
           {plans.map((plan) => (
             <div
               key={plan.id}

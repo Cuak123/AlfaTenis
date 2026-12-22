@@ -14,13 +14,21 @@ mejora el sitio pero no lo bloquea.
 Estas dos salen de **alfatenis.com**, tu sitio actual. No son invenciones
 nuestras: están publicadas ahí hoy. Solo hace falta saber si siguen vigentes.
 
-0.1 **¿La clase de prueba sigue siendo GRATIS?**
-    Tu web la anuncia como *"SOLICITA TU CLASE DE PRUEBA GRATIS"*. La web nueva
-    dice solo "Agenda tu clase de prueba", sin la palabra gratis, porque nadie
-    la había confirmado. Es el botón principal del sitio y aparece dos veces:
-    si es gratis, decirlo es probablemente lo que más puede subir las consultas
-    de todo lo que hemos hecho. Si ya no lo es, mejor saberlo antes de que
-    alguien llegue esperándolo.
+0.1 **RESUELTO (2026-12-22): la primera clase cuesta S/ 20, y se descuentan
+    del primer paquete.** O sea: a quien se matricula no le cuesta nada. En la
+    web se llama clase de prueba, y el precio nunca aparece sin el descuento al
+    lado. Quedan dos cosas de esto:
+
+    **a) Vuestras redes dicen que es GRATIS.** Instagram, Facebook y TikTok
+    anuncian *"SOLICITA TU CLASE DE PRUEBA GRATIS"*. Con el descuento la
+    diferencia es pequeña —sale gratis si te matriculas— pero no es ninguna:
+    quien no se matricule pagó S/ 20. Conviene ajustar el texto de las redes a
+    "gratis si te matriculas" para que digan lo mismo que la web.
+
+    **b) ¿Qué incluye esa clase?** La web solo dice el precio, porque nadie lo
+    ha confirmado. Si incluye evaluación de nivel, recomendación de programa o
+    material, decidlo y lo ponemos: es lo que hace que pagar por la primera
+    clase se entienda como valor y no como peaje.
 
 0.2 **¿El horario de clases sigue siendo de 4:00 a 7:00 p. m.?**
     Tu web dice *"De las 4:00 pm a 7:00 pm"*. La web nueva **no publica ningún
